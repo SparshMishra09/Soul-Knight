@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ruflo status *)",
+      "Bash(ruflo init *)",
+      "Bash(ruflo daemon *)",
+      "Bash(ruflo mcp *)",
+      "Bash(git init *)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "claude-flow"
+  ],
+  "enableAllProjectMcpServers": true
+}
